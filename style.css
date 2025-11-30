@@ -1,0 +1,20 @@
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+}
+
+input,button{
+    font-size: 16px;
+    padding: 10px;
+    margin: 5px;
+}
+
+#timeDisplay {
+    font-size: 24px;
+    margin-top: 10px;
+}
